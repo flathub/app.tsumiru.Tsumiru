@@ -50,7 +50,7 @@ modules:
     sources:
       - type: git
         url: https://github.com/Suwayomi/Suwayomi-Tsumiru.git
-        commit: 0b7db6873a9f2680bb5ff23cc8b48a8adf39d850
+        commit: 89d08014f941264fb7b97e3f14e079087042bf2d
       - type: archive
         url: https://sqlite.org/2026/sqlite-amalgamation-3540100.zip
         sha256: 0a9c8e34352dad46006aa82836d5383bff9dc6bc9ce5a60553c05aa30e6ad1f9
